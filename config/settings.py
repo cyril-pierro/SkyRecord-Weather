@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     app_name: str = "SkyRecord Weather"
     app_env: Literal["local", "docker", "test", "prod"] = "local"
     app_version: str = "1.0.0"
-    owner_name: str = "Cyril Davif"
+    owner_name: str = "Per Peter Badasu"
     owner_linkedin: str = "https://www.linkedin.com/in/cyrildavif/"
     pm_accelerator_url: str = "https://www.linkedin.com/company/product-manager-accelerator/"
 

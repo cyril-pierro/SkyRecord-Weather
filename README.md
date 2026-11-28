@@ -115,7 +115,7 @@ Copy `.env.example` to `.env`. The most useful variables are:
 | --- | --- | --- |
 | `DATABASE_URL` | `sqlite:///./weather.db` | SQLAlchemy URL. `postgresql://` is normalized to the psycopg driver. |
 | `AUTO_CREATE_TABLES` | `true` | Create tables on startup. Set `false` when using Alembic/Docker. |
-| `OWNER_NAME` | `Cyril Davif` | Shown in the UI, exports, and PDFs. |
+| `OWNER_NAME` | `Per Peter Badasu` | Shown in the UI, exports, and PDFs. |
 | `OWNER_LINKEDIN` | profile URL | Shown in the app metadata. |
 | `MAX_RANGE_DAYS` | `366` | Maximum inclusive date range. |
 | `MAX_FORECAST_DAYS` | `16` | Forecast horizon accepted by validation. |
